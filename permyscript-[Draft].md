@@ -51,7 +51,7 @@ is equivalent to
 {
   "main": [
     "It's nice to ", { "branch": "finally-or-at-last", "then": [" meet you"] }
-  ]
+  ],
   "finally-or-at-last": [
     "finally", "at last"
   ]
