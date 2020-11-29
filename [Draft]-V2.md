@@ -167,3 +167,17 @@ This could be written instead as
   ...
 }
 ~~~
+
+## Sub branch definitions
+
+~~~
+{
+  "main": [
+    ["A", { "branch": "letters.B" }, { "branch": "letters.C" } ]
+  ],
+  "letters": {
+    "B": ["b"],
+    "C": ["c"]
+  }
+}
+~~~
