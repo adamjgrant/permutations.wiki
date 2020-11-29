@@ -98,7 +98,7 @@ Right now, branches just plop into place as an independent array, preventing you
 ~~~json
 {
   "main": [
-    { "branch": "A", "then" { "branch": "C" } }, 
+    { "branch": "A", "then": { "branch": "C" } }, 
     { "branch": "B", "then": { "branch": "C" } }
   ],
   ...
