@@ -90,3 +90,80 @@ const tree = new Tree(data);
 tree.permutations; // Return all permutations
 tree.one;          // Return one random permutation
 ~~~
+
+## Unwrapped branches
+
+Right now, branches just plop into place as an independent array, preventing you from doing some things easily. If I want to use either branch A or B, but then tack on C at the end, I have to do this.
+
+~~~json
+{
+  "main": [
+    { "branch": "A", "then" { "branch": "C" } }, 
+    { "branch": "B", "then": { "branch": "C" } }
+  ],
+  ...
+}
+~~~
+
+Unwrapping the branch adds the branch's array with just its members.
+
+~~~json
+{
+  "main": [
+    { "branch": "A" }
+  ],
+  "A": ["A", "B"]
+}
+~~~
+
+is the equivalent of
+
+~~~json
+{
+  "main": [
+    ["A", "B"]
+  ]
+}
+~~~
+
+but
+
+~~~json
+{
+  "main": [
+    { "*branch": "A" }
+  ],
+  "A": ["A", "B"]
+}
+~~~
+
+is the equivalent of
+
+~~~json
+{
+  "main": ["A", "B"]
+}
+~~~
+
+Now to return to the original example
+
+~~~json
+{
+  "main": [
+    { "branch": "A", "then" { "branch": "C" } }, 
+    { "branch": "B", "then": { "branch": "C" } }
+  ],
+  ...
+}
+~~~
+
+This could be written instead as
+
+~~~json
+{
+  "main": [
+    { "*branch": "A" }, { "*branch": "B" }, { "branch": "C" }
+  ],
+  ...
+}
+~~~
