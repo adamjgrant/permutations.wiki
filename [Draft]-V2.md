@@ -150,7 +150,7 @@ Now to return to the original example
 ~~~json
 {
   "main": [
-    { "branch": "A", "then" { "branch": "C" } }, 
+    { "branch": "A", "then": { "branch": "C" } }, 
     { "branch": "B", "then": { "branch": "C" } }
   ],
   ...
