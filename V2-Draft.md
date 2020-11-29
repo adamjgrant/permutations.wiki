@@ -88,5 +88,5 @@ Instead of `new Tree(data, true)` where the second parameter is "one_random" the
 ~~~javascript
 const tree = new Tree(data);
 tree.permutations; // Return all permutations
-tree.one;   // Return one random permutation
+tree.one;          // Return one random permutation
 ~~~
