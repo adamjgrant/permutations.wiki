@@ -41,6 +41,7 @@ So this...
     "foobar", "barfoo", [
       "fizz", "buzz"
     ]
+  ]
 }
 ~~~
 
