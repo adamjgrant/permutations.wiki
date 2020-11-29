@@ -80,3 +80,13 @@ Specify a custom join string, such as a space.
 All personnel ages 18 and younger must have a parents signature
 All personnel must have a parents signature ages 18 and younger
 ~~~
+
+## One random is its own method
+
+Instead of `new Tree(data, true)` where the second parameter is "one_random" the one_random selection is based on a call, not the instantiation.
+
+~~~javascript
+const tree = new Tree(data);
+tree.permutations; // Return all permutations
+tree.one_random;   // Return one random permutation
+~~~
