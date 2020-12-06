@@ -181,3 +181,21 @@ This could be written instead as
   }
 }
 ~~~
+
+## Functional permutations
+
+* It's not clear what "string" would be here in more complex examples.
+
+~~~json
+[
+  "Foo"
+  [
+    { "fn": (string) => string.toLowerCase() },
+    { "fn": (string) => string.toUpperCase() }
+  ]
+]
+~~~
+["foo", "FOO"]
+~~~
+
+~~~
