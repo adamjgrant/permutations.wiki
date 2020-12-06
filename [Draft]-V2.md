@@ -190,12 +190,12 @@ This could be written instead as
 [
   "Foo"
   [
-    { "fn": (string) => string.toLowerCase() },
-    { "fn": (string) => string.toUpperCase() }
+    { "fn": "(string) => string.toLowerCase()" },
+    { "fn": "(string) => string.toUpperCase()" }
   ]
 ]
 ~~~
-["foo", "FOO"]
-~~~
 
+~~~
+["foo", "FOO"]
 ~~~
