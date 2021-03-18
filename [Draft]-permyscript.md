@@ -17,7 +17,7 @@ You could use a placeholder that is resolved by a callback in the next level. Le
       }
     }
   ],
-  "searching-for": [["looking for "], { "set_callback": ["hiring ", "$a", "a"] }]],
+  "searching-for": [["looking for "], { "set_callback": ["hiring ", "$a", "a"] }],
   "creative-director": [
     "creative ", { "callback": ["art ", "$a", "an"] }, [
       "director"
