@@ -68,4 +68,4 @@ This can be done recursively to produce more complex permutations, like in the w
 }
 ~~~
 
-These are just the basics. There is much more you can do with the permutation generator. See the other topics in the Pages menu to learn more.
+These are just the basics. There is much more you can do with the permutation generator. *See the other topics in the Pages menu* to learn more.
