@@ -27,3 +27,9 @@ You could use a placeholder that is resolved by a callback in the next level. Le
 ~~~
 
 This is one way to do it, but is probably a little inflexible for other use cases.
+
+## Then branching
+
+Similar to `{ "branch": "something", "then": [a, b, c] }`, The `then` directive can be used in permyscript
+
+[Thursday March 18, 2021 01:30 PM] Note: This has not been implemented.
