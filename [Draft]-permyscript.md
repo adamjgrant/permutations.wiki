@@ -1,59 +1,29 @@
-# Permyscript is a shorthand syntax to compile to regular ol' json. It is finely-tuned to make permutation configurations easier to write.
+Say you had this permutation
 
-Despite being a script, it does not require any special extra compiler, instead it leverages the text field of a JSON array value.
+- I’m
+  - looking for, hiring a
+    - creative, art
+	- director
+
+The “a” as in “hiring a” would be “an” if followed by “art” but not creative. But we don’t want to slip in an “n” to accompany the “a” if we start with “looking for.” How do you solve for this?
+You could use a placeholder that is resolved by a callback in the next level. Let’s make “a” the default but give the next level the option to specify an alternative.
 
 ~~~json
-{
+{  
   "main": [
-    { 
-      "permyscript": `
-        Foo
-        Bar
-          Fizz
-      ` 
+    "I'm ", {
+      "branch": "searching-for", "then": {
+        "branch": "creative-director"
+      }
     }
-  ]
-}
-~~~
-
-Is equivalent to
-
-~~~json
-{
-  "main": [
-    "Foo", "Bar", [
-      "Fizz"
+  ],
+  "searching-for": [["looking for "], { "set_callback": ["hiring ", "$a", "a"] }]],
+  "creative-director": [
+    "creative ", { "callback": ["art ", "$a", "an"] }, [
+      "director"
     ]
   ]
 }
 ~~~
 
-## Quick branching shortcut
-
-~~~json
-{
-  "main": [
-    { 
-      "permyscript": `
-        It's nice to <<
-          finally
-          at last
-        >> meet you
-      ` 
-    }
-  ]
-}
-~~~
-
-is equivalent to
-
-~~~json
-{
-  "main": [
-    "It's nice to ", { "branch": "finally-or-at-last", "then": [" meet you"] }
-  ],
-  "finally-or-at-last": [
-    "finally", "at last"
-  ]
-}
-~~~
+This is one way to do it, but is probably a little inflexible for other use cases.
