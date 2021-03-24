@@ -23,11 +23,11 @@ const data = {
 }
 ~~~
 
-Just call `.one` on the permutations to get a single random permutation.
+Just call `.one` on the permutation tree instance to get a single random permutation.
 
 ~~~js
 const tree = new Permute(data, true);
-const permutations = tree.permutations.one;
+const permutations = tree.one;
 console.log(permutations);
 ~~~
 
