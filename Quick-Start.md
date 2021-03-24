@@ -6,6 +6,14 @@
       i. For example, to run the weather example, `node random examples/weather`.
    b. To get all permutations, run the same command but with `node index`.
 
+## Include JS
+
+~~~js
+const tree = new Permute(data, true);
+const permutations = tree.one; // One permutation
+console.log(permutations);
+~~~
+
 ## Create a permutation structure
 
 The simplest permutation is
