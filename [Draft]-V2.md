@@ -199,3 +199,37 @@ This could be written instead as
 ~~~
 ["foo", "FOO"]
 ~~~
+
+## Config
+
+Separate JSON object that can optionally be passed in to set configuration values.
+
+~~~js
+const permutation_obj = { main: ["a", ["b", "c"]] },
+      config          = {
+      },
+
+      Permute = require("./permute"),
+      tree = new Permute(permutation_object, config);
+~~~
+
+### Delimiter
+
+Specify a delimiter between each concatenation. Default is the empty string.
+
+~~~js
+const permutation_obj = { main: ["a", ["b", "c"]] },
+      config          = {
+        delimiter: " AND "
+      },
+
+      Permute = require("./permute"),
+      tree = new Permute(permutation_object, config);
+      
+      tree.permutations;
+~~~
+
+~~~
+a AND b
+a AND c
+~~~
